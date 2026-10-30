@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm SK Mizanur Rahman 👋
 
-<!--
-**skmizanurrahman07/skmizanurrahman07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business Analyst turned Data Analyst** based in Birmingham, UK.
+I turn business questions into clear, data-driven answers using Python, Power BI and machine learning.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔍 Explore and clean data with **Python** (Pandas, NumPy, SciPy)
+- 📊 Build dashboards and reports in **Power BI** and **Tableau**
+- 🤖 Train and compare **machine learning** models (scikit-learn, XGBoost, LightGBM)
+- 🛡️ Apply **GDPR** and responsible data practice
+
+## Featured project
+
+**[Healthcare Insurance Cost Analysis and Prediction](https://github.com/skmizanurrahman07/codeinsitute_project2_healthcare_insurance_cost_analysis)**
+Analysed 1,337 policyholder records to find what drives insurance charges. Random Forest performed best (R² 0.87). Smoking status was the dominant factor.
+🔗 [Live Streamlit app](https://healthcare-insurance-cost-b71903468e94.herokuapp.com/)
+
+## Tools
+
+Python · Pandas · NumPy · SciPy · Matplotlib · Seaborn · Plotly · scikit-learn · XGBoost · LightGBM · Streamlit · Power BI · Tableau · Git · VS Code · GitHub Copilot · Azure
+
+## Background
+
+Years of experience in business analysis, project coordination and retail operations, plus an MBA, APMP and Microsoft Azure certifications.
+
+## Get in touch
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/sk-mizanur-rahman)
+- 📧 skmrahman82@yahoo.co.uk
+
+📍 Open to junior data analyst and business intelligence roles in the Midlands.

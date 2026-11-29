@@ -12,6 +12,8 @@ I turn business questions into clear, data-driven answers using Python, Power BI
 
 ## Featured project
 
+**[https://github.com/skmizanurrahman07/nhs-ae-performance-analytics]**
+
 **[Healthcare Insurance Cost Analysis and Prediction](https://github.com/skmizanurrahman07/codeinsitute_project2_healthcare_insurance_cost_analysis)**
 Analysed 1,337 policyholder records to find what drives insurance charges. Random Forest performed best (R² 0.87). Smoking status was the dominant factor.
 🔗 [Live Streamlit app](https://healthcare-insurance-cost-b71903468e94.herokuapp.com/)

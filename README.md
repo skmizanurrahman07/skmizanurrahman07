@@ -1,6 +1,6 @@
 # Hi, I'm SK Mizanur Rahman 👋
 
-**Business Analyst turned Data Analyst** based in Birmingham, UK.
+**Data Analytics | Data Engineering | Azure Cloud | Business Intelligence** based in Birmingham, UK.
 I turn business questions into clear, data-driven answers using Python, Power BI and machine learning.
 
 ## What I do

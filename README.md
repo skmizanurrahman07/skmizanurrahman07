@@ -33,7 +33,7 @@ End-to-end healthcare analytics and data-engineering portfolio project covering 
 
 Analysed **1,337 insurance records** to investigate healthcare-cost drivers and compare machine-learning models. Random Forest achieved the strongest performance with **R² 0.87**.
 
-👉 [View Healthcare Insurance Project](YOUR-EXISTING-REPOSITORY-LINK)
+👉 [View Healthcare Insurance Project](https://github.com/skmizanurrahman07/unit3_summative_assessment)
 
 ## Technology
 
